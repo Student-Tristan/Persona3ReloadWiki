@@ -1,0 +1,313 @@
+/*General CSS*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    background-color: #00127f;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/*ID CSS*/
+
+#wrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+#leftside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+}
+
+#triangle {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+#triangle::before {
+    content: "";
+    position: fixed;
+    background-color: #1f399e;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 50%;
+    height: 250px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/*Semantic Component CSS*/
+
+header {
+    width: 25%;
+}
+
+nav {
+    text-align: left;
+    width: 50%;
+}
+
+article {
+    width: 90%;
+    background-color: #0db1f3;
+    border-style: solid;
+    border-width: 3px;
+    border-color: white;
+    align-self: center;
+}
+
+main {
+    width: 45%;
+    background-color: #0db1f3;
+    border-style: solid;
+    border-width: 3px;
+    border-color: white;
+    margin-top: 25px;
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    background-color: #0d0e19;
+    width: 100%;
+    color: white;
+    margin-top: 25px;
+}
+
+/*Media CSS*/
+
+header img {
+    margin-top: 25%;
+    margin-bottom: 100px;
+    max-width: 100%;
+}
+
+video {
+    width: 95%;
+    margin-left: 1vw;
+}
+
+article img {
+    width: 50%;
+    margin-left: 1vw;
+}
+
+/*Text CSS*/
+
+table {
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 6vw;
+    margin-top: 3vw;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 4vw;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 1vw;
+    margin-right: 1vw;
+}
+
+th {
+    font-size: 3vw;
+    border-style: solid;
+    border-width: 3px;
+    border-color: black;
+}
+
+p,
+dl,
+dd {
+    font-size: 2vw;
+    margin-top: 0;
+    margin-bottom: 1vw;
+    margin-left: 1vw;
+    margin-right: 1vw;
+}
+
+td {
+    font-size: 2vw;
+    margin-top: 0;
+    margin-bottom: 1vw;
+    margin-left: 1vw;
+    margin-right: 1vw;
+    border-style: solid;
+    border-width: 3px;
+    border-color: black;
+}
+
+/*Semantic Text CSS*/
+
+nav ul {
+    margin-top: auto;
+    margin-bottom: 100px;
+    list-style-type: none;
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 2vw;
+}
+
+nav a:link {
+    color: white;
+}
+
+nav a:visited {
+    color: white;
+}
+
+nav a:hover {
+    color: #0db1f3;
+}
+
+article h2 {
+    margin-top: 3vw;
+}
+
+article a {
+    text-decoration: none;
+    margin-left: 1vw;
+    margin-bottom: 3vw;
+}
+
+article a:link {
+    color: black;
+}
+
+article a:visited {
+    color: black;
+}
+
+article a:hover {
+    color: #1f399e;
+}
+
+td a {
+    text-decoration: none;
+}
+
+td a:link {
+    color: #00127f;
+}
+
+td a:visited {
+    color: #00127f;
+}
+
+td a:hover {
+    color: #1f399e;
+}
+
+footer p {
+    margin-bottom: 1vw;
+    margin-top: 1vw;
+}
+
+/*Mobile View*/
+@media (max-width: 600px) {
+    /*ID CSS*/
+
+    #wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #leftside {
+        width: 100%;
+    }
+
+    #triangle::before {
+        width: 0%;
+    }
+
+    #triangle {
+        flex-direction: column;
+        background-color: #1f399e;
+        margin-bottom: 5px;
+    }
+
+    /*Semantic Component CSS*/
+
+    header {
+        width: 100%;
+    }
+
+    nav {
+        text-align: center;
+        width: 100%;
+    }
+
+    main {
+        width: 90%;
+        margin-left: 5%;
+        margin-right: 5%;
+        margin-top: 5px;
+    }
+
+    footer {
+        margin-top: 5px;
+    }
+
+    /*Media CSS*/
+
+    header img {
+        width: 70%;
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-left: 15%;
+        margin-right: 15%;
+    }
+
+    /*Text CSS*/
+
+    h1 {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 15px;
+    }
+
+    p,
+    dl {
+        font-size: 10px;
+    }
+
+    /*Semantic Text CSS*/
+
+    nav ul {
+        padding: 0;
+        margin-bottom: 0;
+    }
+
+    nav a {
+        font-size: 4vw;
+    }
+}
+
+/*Large Desktop View (Tested to 1920px)*/
+@media (min-width: 1368px) {
+    header img {
+        width: 171px;
+    }
+}
