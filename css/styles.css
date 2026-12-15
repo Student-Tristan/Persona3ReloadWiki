@@ -190,11 +190,11 @@ article a {
 }
 
 article a:link {
-    color: black;
+    color: #00127f;
 }
 
 article a:visited {
-    color: black;
+    color: #00127f;
 }
 
 article a:hover {
