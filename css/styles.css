@@ -115,7 +115,6 @@ h1 {
     font-size: 6vw;
     margin-top: 3vw;
     margin-bottom: 0;
-    -webkit-text-stroke: .07vw gray;
 }
 
 h2 {
@@ -124,7 +123,6 @@ h2 {
     margin-bottom: 0;
     margin-left: 1vw;
     margin-right: 1vw;
-    -webkit-text-stroke: .07vw gray;
 }
 
 th {
@@ -132,7 +130,6 @@ th {
     border-style: solid;
     border-width: 3px;
     border-color: black;
-    -webkit-text-stroke: .07vw gray;
 }
 
 p,
@@ -143,7 +140,6 @@ dd {
     margin-bottom: 1vw;
     margin-left: 1vw;
     margin-right: 1vw;
-    -webkit-text-stroke: .07vw gray;
 }
 
 td {
@@ -155,7 +151,6 @@ td {
     border-style: solid;
     border-width: 3px;
     border-color: black;
-    -webkit-text-stroke: .07vw gray;
 }
 
 /*Semantic Text CSS*/
@@ -208,7 +203,6 @@ article a:hover {
 
 td a {
     text-decoration: none;
-    -webkit-text-stroke: 0;
 }
 
 td a:link {
@@ -226,7 +220,6 @@ td a:hover {
 footer p {
     margin-bottom: 1vw;
     margin-top: 1vw;
-    -webkit-text-stroke: 0;
 }
 
 /*Mobile View*/
